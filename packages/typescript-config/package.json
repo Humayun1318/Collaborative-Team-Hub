@@ -1,0 +1,9 @@
+{
+  "name": "typescript-config",
+  "version": "1.0.0",
+  "private": true,
+  "main": "./base.json",
+  "dependencies": {
+    "typescript": "^5.3.0"
+  }
+}
